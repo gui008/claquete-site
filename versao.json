@@ -1,9 +1,9 @@
 {
-  "versao": "0.3.1",
-  "nota": "Botão para instalar o que falta em Configurações, o app agora acha o Blender, rotina automática ou manual com lista de vídeos e Início em formato de chat.",
-  "url": "https://github.com/gui008/claquete-site/releases/download/v0.3.1/Claquete-0.3.1.bin",
-  "tamanho": 263920676,
-  "sha256": "c3105580b094b6d32c577766812a3c76e23411b6b8c5d1690bc17dfb96ad5f7f",
-  "iv": "SZWT3KkafQgmmFiVf9fFSw==",
-  "assinatura": "AWUYGUyW0r1np219lJzHW6unr2XfiIicom-0RBf0JTB28i7-HsaxOx3pO-gOrPuYTdNkGg71ZPPFiB7dBFZ1Bg"
+  "versao": "0.4.0",
+  "nota": "Rotina continua de onde parou, avisos do Windows, segundo plano, publicar no TikTok e Instagram, voz ElevenLabs opcional, primeiros passos, guia de conexões e correção do botão Escolher o Blender.",
+  "url": "https://github.com/gui008/claquete-site/releases/download/v0.4.0/Claquete-0.4.0.bin",
+  "tamanho": 263923288,
+  "sha256": "437d1e5ba1c9690345899f469595e4268d96fa5630b1c29d6caff9e0735cb653",
+  "iv": "wDcslRf2StLbZLD0hGM6nQ==",
+  "assinatura": "DfXS0zPNx-BzM3KXEZpU2ogSW0nuVH1LILZA9f2jqIhXV6q5vC_DIjf0ynxmCWGgBF7WtsLUF1fsGZ_X-rc4CA"
 }
