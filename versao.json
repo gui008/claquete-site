@@ -1,9 +1,9 @@
 {
-  "versao": "0.4.1",
-  "nota": "Visual novo, mais moderno.",
-  "url": "https://github.com/gui008/claquete-site/releases/download/v0.4.1/Claquete-0.4.1.bin",
-  "tamanho": 263924334,
-  "sha256": "29afae91e2b7efeaf835220667c5ba25bfe60931684c20a318a509194179b134",
-  "iv": "SG2fJB8dMFlrCMoz/ewCuA==",
-  "assinatura": "H9RYRmSr4Ka1K9-Uaf0jl_st08mXKlFwF2bllWcCK2G4iIo-RmAP04vrCzAU3aDbX7UYxrpuKkvWNEg0foWTBw"
+  "versao": "0.4.2",
+  "nota": "Visual novo com tema claro e escuro, e cabines do estúdio com equipes animadas por etapa.",
+  "url": "https://github.com/gui008/claquete-site/releases/download/v0.4.2/Claquete-0.4.2.bin",
+  "tamanho": 263930566,
+  "sha256": "4ab852272d91a2d793ce3d24c85f66e5ab376f6baced62fe927cdbda7a272be6",
+  "iv": "2YkFXugwmlthRGIMpf8e5A==",
+  "assinatura": "mvJQ211XDdfNlx9G_zw4WimxNqEk44UAmWh7ri2hv6jsFGiiTxFve_-y29BK1w_yczI8VbWCvyFry3a514DjAg"
 }
